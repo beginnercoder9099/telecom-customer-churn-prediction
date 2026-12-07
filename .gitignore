@@ -1,0 +1,18 @@
+# Keep raw and processed data out of Git
+Data/raw/*
+!Data/raw/.gitkeep
+Data/processed/*
+!Data/processed/.gitkeep
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
