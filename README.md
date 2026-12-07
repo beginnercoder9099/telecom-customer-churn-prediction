@@ -54,7 +54,7 @@ The model is best used for risk ranking and prioritisation, not as a definitive 
 2. Install dependencies using `pip install -r requirements.txt`.
 3. Download the dataset from the official UCI source.
 4. Place it in `Data/raw/Customer Churn.csv`.
-5. Launch Jupyter Notebook and open the notebook in the `notebooks/` directory.
+5. 5. Launch Jupyter Notebook and open the notebook in the `Notebooks/` directory.
 
 ## Dataset Attribution
 Iranian Churn Dataset, UCI Machine Learning Repository, https://doi.org/10.24432/C5JW3Z, licensed under CC BY 4.0.
